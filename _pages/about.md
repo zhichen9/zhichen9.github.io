@@ -10,7 +10,7 @@ redirect_from:
 Welcome to my personal website!
 
 <p style="margin-bottom: 10px;">
-Hi! I’m Zhi Chen, a first-year Ph.D. student in Supply Chain Management at the C. T. Bauer College of Business, University of Houston.
+Hi! I’m Zhi Chen, a second-year Ph.D. student in Supply Chain Management at the C. T. Bauer College of Business, University of Houston.
 </p>
 
 <p style="margin-bottom: 10px;">
