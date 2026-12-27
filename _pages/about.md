@@ -14,7 +14,7 @@ Hi! I’m Zhi Chen, a second-year Ph.D. student in Supply Chain Management at th
 </p>
 
 <p style="margin-bottom: 10px;">
-My research interests focus on <em>Healthcare Operations</em>, <em>Digital Platforms</em>, <em>Retail Operations</em>, <em>Online Reviews</em>, and <em>Information Technology</em>.
+My research interests focus on <em>Healthcare Operations</em>, <em>Digital Platforms</em>, <em>Retail Operations</em>, <em>Online Reviews</em>, <em>Supply Chain Finance</em>, <em>Operations-Finance Interface</em>, and <em>Information Technology</em>.
 </p>
 
 <p style="margin-bottom: 10px;">
